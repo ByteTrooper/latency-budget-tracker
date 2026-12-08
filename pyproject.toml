@@ -1,0 +1,13 @@
+[project]
+name = "latency-budget-tracker"
+version = "0.1.0"
+description = "Per-stage latency budgets for voice and LLM agent pipelines: time each stage, check it against a budget, and get p50/p95 overrun reports. Standard library only."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
